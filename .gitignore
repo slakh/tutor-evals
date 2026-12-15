@@ -1,0 +1,13 @@
+# Allow only the published modules, generated demo and documentation.
+# Every edit to the allowed files still needs a content review.
+*
+!.gitignore
+!README.md
+!Hints.luau
+!Cases.luau
+!Division.luau
+!evaluate.luau
+!edges.luau
+!build.py
+!index.html
+!lesson.svg
