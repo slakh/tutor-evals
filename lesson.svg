@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="964" height="416" viewBox="0 0 964 416">
+<title>827 divided by 8. There are two tens to share across eight cars.</title>
+<rect width="964" height="416" rx="20" fill="#142f4b"/>
+<g font-family="Arial, sans-serif" font-weight="bold">
+<text x="36" y="42" fill="#86eac6" font-size="18">EQUAL SHARES</text>
+<text x="927" y="42" fill="#fffdf5" text-anchor="end" font-size="23">827 ÷ 8</text>
+<g transform="translate(0,58)" text-anchor="middle">
+<text x="482" y="35.54" font-size="31" fill="#FFFDF5">2 tens   ÷   8 cars</text>
+<rect x="42.5" y="70" width="102.875" height="109" rx="10" fill="#305975"/>
+<rect x="42.5" y="179" width="102.875" height="8" rx="4" fill="#FFAA9B"/>
+<rect x="57.11" y="187" width="16" height="16" rx="2.88" fill="#FFD474"/>
+<rect x="114.765" y="187" width="16" height="16" rx="2.88" fill="#FFD474"/>
+<text x="93.9375" y="140.34" font-size="51" fill="#FFD474">0</text>
+<rect x="153.375" y="70" width="102.875" height="109" rx="10" fill="#305975"/>
+<rect x="153.375" y="179" width="102.875" height="8" rx="4" fill="#FFAA9B"/>
+<rect x="167.985" y="187" width="16" height="16" rx="2.88" fill="#FFD474"/>
+<rect x="225.64" y="187" width="16" height="16" rx="2.88" fill="#FFD474"/>
+<text x="204.812" y="140.34" font-size="51" fill="#FFD474">0</text>
+<rect x="264.25" y="70" width="102.875" height="109" rx="10" fill="#305975"/>
+<rect x="264.25" y="179" width="102.875" height="8" rx="4" fill="#FFAA9B"/>
+<rect x="278.86" y="187" width="16" height="16" rx="2.88" fill="#FFD474"/>
+<rect x="336.515" y="187" width="16" height="16" rx="2.88" fill="#FFD474"/>
+<text x="315.688" y="140.34" font-size="51" fill="#FFD474">0</text>
+<rect x="375.125" y="70" width="102.875" height="109" rx="10" fill="#305975"/>
+<rect x="375.125" y="179" width="102.875" height="8" rx="4" fill="#FFAA9B"/>
+<rect x="389.735" y="187" width="16" height="16" rx="2.88" fill="#FFD474"/>
+<rect x="447.39" y="187" width="16" height="16" rx="2.88" fill="#FFD474"/>
+<text x="426.562" y="140.34" font-size="51" fill="#FFD474">0</text>
+<rect x="486" y="70" width="102.875" height="109" rx="10" fill="#305975"/>
+<rect x="486" y="179" width="102.875" height="8" rx="4" fill="#FFAA9B"/>
+<rect x="500.61" y="187" width="16" height="16" rx="2.88" fill="#FFD474"/>
+<rect x="558.265" y="187" width="16" height="16" rx="2.88" fill="#FFD474"/>
+<text x="537.438" y="140.34" font-size="51" fill="#FFD474">0</text>
+<rect x="596.875" y="70" width="102.875" height="109" rx="10" fill="#305975"/>
+<rect x="596.875" y="179" width="102.875" height="8" rx="4" fill="#FFAA9B"/>
+<rect x="611.485" y="187" width="16" height="16" rx="2.88" fill="#FFD474"/>
+<rect x="669.14" y="187" width="16" height="16" rx="2.88" fill="#FFD474"/>
+<text x="648.312" y="140.34" font-size="51" fill="#FFD474">0</text>
+<rect x="707.75" y="70" width="102.875" height="109" rx="10" fill="#305975"/>
+<rect x="707.75" y="179" width="102.875" height="8" rx="4" fill="#FFAA9B"/>
+<rect x="722.36" y="187" width="16" height="16" rx="2.88" fill="#FFD474"/>
+<rect x="780.015" y="187" width="16" height="16" rx="2.88" fill="#FFD474"/>
+<text x="759.188" y="140.34" font-size="51" fill="#FFD474">0</text>
+<rect x="818.625" y="70" width="102.875" height="109" rx="10" fill="#305975"/>
+<rect x="818.625" y="179" width="102.875" height="8" rx="4" fill="#FFAA9B"/>
+<rect x="833.235" y="187" width="16" height="16" rx="2.88" fill="#FFD474"/>
+<rect x="890.89" y="187" width="16" height="16" rx="2.88" fill="#FFD474"/>
+<text x="870.062" y="140.34" font-size="51" fill="#FFD474">0</text>
+<text x="283" y="265.04" font-size="31" fill="#86EAC6">0 × 10 = 0 per car</text>
+<rect x="569" y="229" width="147" height="57" rx="14" fill="#FFD474"/>
+<text x="642.5" y="265.66" font-size="24" fill="#112A43">2 left</text>
+<rect x="745" y="228" width="26" height="26" rx="4.68" fill="#FFD474"/>
+<rect x="781" y="228" width="26" height="26" rx="4.68" fill="#FFD474"/>
+</g>
+<text x="482" y="386" fill="#fffdf5" font-size="22" text-anchor="middle">Each car gets zero tens. Keep the tens place, then trade the two tens for ones.</text>
+</g></svg>
