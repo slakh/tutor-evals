@@ -4,7 +4,11 @@ I built a Roblox math game for my daughter. When she finishes a problem with hel
 
 This is the part of the game that chooses a first hint and draws a lesson using the numbers the player just saw.
 
-**[Download the interactive demo](./index.html)** using GitHub's download button and open it in a browser. Try **Middle zero**, then **Two errors**. Switch between equal shares, long division and partial quotients. The six examples run offline without Roblox, an account or an API key.
+**[Try the interactive demo](https://slakh.github.io/tutor-evals/)** · [See the test runs](https://github.com/slakh/tutor-evals/actions/workflows/evaluate.yml)
+
+Choose **Middle zero**, then **Two errors**. The player enters 13 both times. Watch which hint changes when the player gives a remainder of 4 instead of 3. Switch between equal shares, long division and partial quotients to see the same problem three ways.
+
+For offline use, download [index.html](./index.html) and open it in a browser. All six examples work without Roblox, an account or an API key.
 
 ## One digit changes the teaching decision
 
