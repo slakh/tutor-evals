@@ -1,0 +1,34 @@
+name: Tutor Evals
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  evaluate:
+    name: Check hints, lessons and demo
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verify and unpack Luau 0.750
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl --fail --location --silent --show-error --retry 3 \
+            https://github.com/luau-lang/luau/releases/download/0.750/luau-ubuntu.zip -o luau.zip
+          echo "4590dfc8af7dfcec163ab8a0947a5f90dbdca7bb5e12e2cb169dbe8f6e878cab  luau.zip" | sha256sum --check
+          unzip -qj luau.zip -d bin
+          chmod +x bin/luau
+          echo "$PWD/bin" >> "$GITHUB_PATH"
+      - name: Compare the three hint rules and test the visual lessons
+        run: luau evaluate.luau
+      - name: Check edge cases and all 7,200 operand pairs
+        run: luau edges.luau
+      - name: Check the embedded demo data and the README figure
+        run: python3 build.py --check
