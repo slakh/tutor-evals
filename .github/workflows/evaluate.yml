@@ -30,5 +30,7 @@ jobs:
         run: luau evaluate.luau
       - name: Check edge cases and all 7,200 operand pairs
         run: luau edges.luau
+      - name: Separate immediate and spaced checks over the last 80 tickets
+        run: luau followup_tests.luau
       - name: Check the embedded demo data and the README figure
         run: python3 build.py --check

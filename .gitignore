@@ -4,6 +4,8 @@
 !.gitignore
 !README.md
 !Hints.luau
+!FollowUps.luau
+!followup_tests.luau
 !Cases.luau
 !Division.luau
 !evaluate.luau
