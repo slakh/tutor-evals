@@ -9,6 +9,19 @@ import re
 ROOT = Path(__file__).resolve().parent
 
 
+def followups():
+    """Export the two practice paths, including a missing follow-up."""
+    output = check_output(["luau", "followup_tests.luau", "-a", "demo"], cwd=ROOT, encoding="utf-8")
+    paths = {"immediate": {}, "spaced": {}}
+    for line in output.splitlines():
+        if line.startswith("CHECK\t"):
+            _, path, outcome, right, tries = line.split("\t")
+            paths[path][outcome] = dict(right=int(right), tries=int(tries))
+    if any(set(path) != {"right", "wrong", "skipped"} for path in paths.values()):
+        raise ValueError("Incomplete follow-up examples")
+    return paths
+
+
 def results():
     runner = ["luau", "evaluate.luau", "-a", "scenes"]
     output = check_output(runner, cwd=ROOT, encoding="utf-8")
@@ -29,7 +42,7 @@ def results():
     for example in examples:
         if len(scenes[f"{example['n']}/{example['d']}"]) != 3:
             raise ValueError("Missing explanatory method")
-    return dict(groups=groups, examples=examples, scenes=scenes)
+    return dict(groups=groups, examples=examples, scenes=scenes, followups=followups())
 
 
 def illustration(data):
@@ -83,7 +96,7 @@ def main():
                 raise SystemExit(f"Stale {path.name}. Run python3 build.py")
         else:
             path.write_text(content, encoding="utf-8")
-    print("Verified 3,510 responses, 585 lesson sets, six demo cases and the README figure.")
+    print("Verified 3,510 responses, 585 lesson sets, six hint examples, both follow-up paths and the README figure.")
 
 
 if __name__ == "__main__":
